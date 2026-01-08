@@ -1,0 +1,28 @@
+# Core ML & Vision (Install latest as per notebook intent)
+numpy
+pandas
+scipy
+opencv-python
+matplotlib
+seaborn
+Pillow
+scikit-image
+torch
+torchvision
+
+# Explicitly upgraded in notebook
+transformers>=4.40.0
+ultralytics
+open3d
+
+# Specific versions found in logs (Optional, for strict reproducibility)
+datasets==4.1.1
+gradio==5.38.1
+pyarrow>=19.0.0
+
+# Utilities
+tqdm
+ipdb
+PyYAML
+shapely
+pycocotools
